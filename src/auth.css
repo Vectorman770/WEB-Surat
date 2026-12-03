@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.authContainer {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f6f9;
+    padding: 32px 16px;
+}
+
+.logoWrapper {
+    width: 84px;
+    height: 84px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    margin-bottom: 24px;
+}
+
+.logoWrapper img {
+    width: 54px;
+    height: auto;
+    object-fit: contain;
+}
+
+.authCard {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.authHeader {
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.authHeader h2 {
+    color: #1e293b;
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.authHeader p {
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.authForm .formGroup {
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.authForm label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.authForm input,
+.authForm select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #2e8b57;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    background-color: #ffffff;
+    color: #1e293b;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.authForm input:focus,
+.authForm select:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+}
+
+.errorText {
+    color: #dc2626;
+    font-size: 0.78rem;
+    margin-top: 4px;
+    display: block;
+}
+
+.btnSubmit {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btnSubmit:hover {
+    background-color: #0069d9;
+}
+
+.authFooter {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+.authFooter a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.authFooter a:hover {
+    text-decoration: underline;
+}
+
+.copyrightText {
+    margin-top: 28px;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-align: center;
+}
